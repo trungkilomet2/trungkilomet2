@@ -1,14 +1,5 @@
 
-<h1 align="center">Hi, I'm Trung Nguyen 👋</h1>
-
-<h3 align="center">
-  Software Developer | C# / .NET | Unity
-</h3>
-
-<p align="center">
-  Building software projects and exploring game development.
-</p>
-
+<h1 align="center">Hi, I'm Nguyen Thanh Trung
 ---
 
 ## 👨‍💻 About Me
@@ -84,4 +75,11 @@ A backend project for movie reservation management.
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/trungkilomet2
+<p align="left">
+  <a href="https://github.com/trungkilomet2">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</p>
