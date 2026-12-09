@@ -51,30 +51,6 @@
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
 </p>
 
-
-## 🚀 Featured Projects
-
-### Alice in Borderland
-A Unity game development project.
-
-- Engine: Unity
-- Language: C#
-- Repository: [View Project](https://github.com/trungkilomet2/AliceInBorderland)
-
-### Movie Reservation System
-A backend project for movie reservation management.
-
-- Backend: Spring Boot
-- Database: PostgreSQL
-- Repository: [View Project](https://github.com/trungkilomet2/Movie-Reservation-System)
-
-## 📚 Currently Learning
-
-- Backend System Design
-- Software Architecture
-- Game Development
-- Full-stack Development
-
 ## 📫 Connect With Me
 
 <p align="left">
