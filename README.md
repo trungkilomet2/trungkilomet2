@@ -79,7 +79,9 @@ A backend project for movie reservation management.
   <a href="https://github.com/trungkilomet2">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  
+  <a href="mailto:trungkilomet2@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
+  
 </p>
