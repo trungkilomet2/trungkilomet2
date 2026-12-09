@@ -41,6 +41,12 @@
   <img src="https://img.shields.io/badge/Unity-FFFFFF?style=for-the-badge&logo=unity&logoColor=black"/>
 </p>
 
+### 🧩 CMS & DXP
+<p align="left">
+  <img src="https://img.shields.io/badge/Sitecore-EB1F1F?style=for-the-badge&logo=sitecore&logoColor=white" />
+  <img src="https://img.shields.io/badge/Liferay-0B5FFF?style=for-the-badge&logo=liferay&logoColor=white" />
+</p>
+
 ### 🔧 Tools & IDEs
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -49,6 +55,7 @@
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
 </p>
+
 
 ## 📫 Connect With Me
 
